@@ -184,9 +184,99 @@ th,td{padding:10px 12px}
 table{font-size:15px}
 }
 /* patched8 */
+/* Reiter Statistik */
+:root{--qf:#D10F0B;--qx:#C28500;--qu:#1B5FA8;--qa:#8F8886;--qm:#6A2C5E;--qfi:#fff;--qxi:#161010;--qui:#fff;--h0:#F8F1F6;--h1:#EBD5E6;--h2:#D9B0CF;--h3:#8D4C7F;--h4:#6A2C5E;--h5:#43173A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--qf:#DB2F25;--qx:#C08A00;--qu:#3987E5;--qa:#7F7472;--qm:#D79BCB;--qxi:#161010;--qui:#161010;--h0:#261A23;--h1:#432A3D;--h2:#633C5A;--h3:#BD85B1;--h4:#D79BCB;--h5:#F3D3EC}}
+:root[data-theme="dark"]{--qf:#DB2F25;--qx:#C08A00;--qu:#3987E5;--qa:#7F7472;--qm:#D79BCB;--qxi:#161010;--qui:#161010;--h0:#261A23;--h1:#432A3D;--h2:#633C5A;--h3:#BD85B1;--h4:#D79BCB;--h5:#F3D3EC}
+#tabs button{min-width:0}
+#tabs i{max-width:100%}
+#qsf .row{margin:0 0 12px}
+#qsf .row:last-child{margin:0}
+#qsf input{width:100%;font-variant-numeric:tabular-nums}
+#qsf fieldset{flex:1 1 260px;min-width:0;margin:0;padding:0;border:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#qsf [aria-invalid=true]{border-color:var(--ac);border-width:2px}
+#qsk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+#qsk .box{margin:0;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+#qsk .box p{margin:0;font-size:13px;font-weight:600;color:var(--mut)}
+#qsk .box b{font:700 32px/1 var(--fc)}
+#qsk .box span{font-size:13px;line-height:1.3;color:var(--mut)}
+#qsk .msg{grid-column:1/-1;margin:0}
+#qsk .msg p{margin:0 0 14px}
+#qsa{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#qsa details.box{padding:6px 12px;min-width:0}
+.qg{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:6px 0 14px}
+.qg>div{display:grid;gap:28px;align-content:start;grid-template-columns:minmax(0,1fr)}
+#qsa article{min-width:0;animation:qein .18s ease-out}
+@keyframes qein{from{opacity:.35}}
+#qsa h3{margin:0;font:700 20px/1.2 var(--fc);letter-spacing:.01em;text-wrap:balance;overflow-wrap:anywhere}
+#qsa h4{display:flex;align-items:center;gap:6px;margin:16px 0 8px;font:600 14px/1.2 var(--f)}
+#qsa .o{margin:4px 0 12px;line-height:1.45}
+#qsa svg{display:block;max-width:none}
+#qsa article svg[data-cols]{font:400 13px var(--f);font-variant-numeric:tabular-nums;-webkit-user-select:none;user-select:none}
+.q3{display:grid;gap:8px 28px}
+.ql{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 10px;font-size:13px;color:var(--ink)}
+.ql span{display:inline-flex;align-items:center;gap:5px}
+.ql .qsk{gap:0}
+#qsa text{fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round}
+#qsa .tl{font-weight:600}
+#qsa .tm{fill:var(--mut);font-size:12px;font-weight:400}
+#qsa .tb,#qsa .fett{font-weight:600}
+#qsa :is(.th,.ti,.if,.ix,.iu){stroke:none}
+#qsa .th{fill:var(--ink)}
+#qsa .ti{fill:var(--card)}
+#qsa .if{fill:var(--qfi)}
+#qsa .ix{fill:var(--qxi)}
+#qsa .iu{fill:var(--qui)}
+.cf{fill:var(--qf)}.cx{fill:var(--qx)}.cu{fill:var(--qu)}.ca{fill:var(--qa)}.cm{fill:var(--qm)}
+.sf{stroke:var(--qf)}.sx{stroke:var(--qx)}.sm{stroke:var(--qm)}.su{stroke:var(--qu)}
+.h0{fill:var(--h0)}.h1{fill:var(--h1)}.h2{fill:var(--h2)}.h3{fill:var(--h3)}.h4{fill:var(--h4)}.h5{fill:var(--h5)}
+.ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.dash{stroke-dasharray:5 5}
+.ring{stroke:var(--card);stroke-width:2;paint-order:stroke}
+.hohl{fill:var(--card);stroke-width:2.5}
+.ring.hohl.sf{stroke:var(--qf)}.ring.hohl.sx{stroke:var(--qx)}
+.lg,.la,.l0,.ls,.lp,.halo{fill:none;stroke:var(--ln);stroke-width:1}
+.la{stroke:var(--mut);opacity:.55}
+.l0{stroke:var(--ink);stroke-width:2}
+.ls{stroke:var(--ink);stroke-width:2}
+.lp{stroke:var(--mut);stroke-width:2}
+.halo{stroke:var(--card);stroke-width:6}
+.zone{fill:var(--soft)}
+.band{fill:var(--qm);opacity:.22}
+.hell{opacity:.3}
+.blass,.low :is(.cf,.cx,.cu,.cm,.hohl){opacity:.35}
+.low .hell{opacity:.15}
+.rahmen{fill:none;stroke:var(--ink);stroke-width:2.5}
+.innen{fill:none;stroke:var(--card);stroke-width:1.5}
+.qh{fill:transparent;stroke:none}
+.qm{cursor:pointer;outline:none}
+.qm.an .qh{stroke:var(--mut);stroke-width:1.5}
+.qm:focus-visible .qh{stroke:var(--ac);stroke-width:2.5}
+[data-near] .qh{pointer-events:none}
+.qt td:first-child{line-height:1.35;overflow-wrap:anywhere}
+.qt td span{display:block;font-size:13px;color:var(--mut)}
+.qt th,.qt td{padding-left:6px;padding-right:6px}
+.qt td{vertical-align:top}
+#qtip{position:absolute;z-index:40;max-width:min(280px,calc(100vw - 16px));padding:9px 12px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;pointer-events:none;font-variant-numeric:tabular-nums;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+#qtip b,#qtip span{display:block}
+@media (min-width:900px){
+#qsf{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+#qsf .row{display:contents}
+#qsf label.li{flex:1 1 160px}
+#qsk{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+#qsk .box{padding:16px 20px}
+#qsk .box b{font-size:38px}
+#qsa{gap:16px}
+#qsa details.box{padding:8px 22px}
+.qg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 40px;padding-bottom:20px}
+.qg>div{gap:36px}
+.qg>.breit{grid-column:1/-1}
+.q3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#qsa h3{font-size:22px}
+}
 </style></head><body><a class="skip" href="#main">Zum Inhalt springen</a><main id="main" tabindex="-1">
 <header class="hd"><div class="brand"><span class="logo sc" aria-hidden="true" translate="no"><u>2</u><s>:</s><u>1</u></span><div><h1 translate="no">Quotentipp</h1><p class="st" id="st"></p></div></div></header>
-<nav id="tabs" aria-label="Bereiche"><button data-t="tipps"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></svg></i><span>Tipps</span></button><button data-t="saison"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></i><span>Saison</span></button><button data-t="vergleich"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 20v-9M12 20V4.5M18.5 20v-6"/></svg></i><span>Vergleich</span></button><button data-t="daten"><i><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></i><span>Daten</span></button></nav>
+<nav id="tabs" aria-label="Bereiche"><button data-t="tipps"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></svg></i><span>Tipps</span></button><button data-t="saison"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></i><span>Saison</span></button><button data-t="vergleich"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 20v-9M12 20V4.5M18.5 20v-6"/></svg></i><span>Vergleich</span></button><button data-t="statistik"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="m7.5 15 4-4.5 3 2.5L20 7"/></svg></i><span>Statistik</span></button><button data-t="daten"><i><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></i><span>Daten</span></button></nav>
 <div class="row" id="bar">
 <div class="seg" id="mseg" role="group" aria-label="Methode"><button data-m="q">Quote</button><button data-m="p">Wahrscheinlichkeit</button></div>
 <label>Fenster in %<input id="w" autocomplete="off" type="number" min="1" max="100" step="1" value="5" inputmode="numeric"></label>
@@ -203,6 +293,17 @@ table{font-size:15px}
 </section>
 <section data-tab="vergleich" hidden>
 <div class="box"><h2>Fenster und Methoden vergleichen</h2><p class="o">Rechnet 11 Fensterbreiten mit beiden Methoden (Quote und Wahrscheinlichkeit) auf denselben Spielen durch.</p><div class="row"><label>Von<input type="date" id="vf"></label><label>Bis<input type="date" id="vt"></label><label>Liga<select id="vl"><option value="">Alle</option></select></label></div><div class="row"><button class="btn pri" id="sv">Alles vergleichen</button></div><div id="vr" aria-live="polite"></div></div>
+</section>
+<section data-tab="statistik" hidden>
+<div class="box" id="qsf">
+<div class="row"><label class="li">Liga<select id="qsl"><option value="">Alle</option></select></label></div>
+<div class="row"><fieldset aria-label="Zeitraum"><label>Datum von<input type="date" id="qsv"></label><label>Datum bis<input type="date" id="qsb"></label></fieldset></div>
+<div class="row"><fieldset aria-label="Favoritenquote"><label>Favoritenquote von<input id="qqv" autocomplete="off" spellcheck="false" inputmode="decimal" placeholder="1,50" aria-describedby="qse"></label><label>Favoritenquote bis<input id="qqb" autocomplete="off" spellcheck="false" inputmode="decimal" placeholder="1,80" aria-describedby="qse"></label></fieldset></div>
+<div class="row"><button class="btn" id="qsr">Filter zurücksetzen</button></div>
+</div>
+<p class="w" id="qse" role="status" hidden></p>
+<div id="qsk" aria-live="polite"></div>
+<div id="qsa"></div>
 </section>
 <section data-tab="daten" hidden>
 <div id="dgrid"><details class="box" id="pb"><summary><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4.5 15v4.5h15V15"/></svg></span>Daten einfügen</summary><p class="o">Am besten als Datei (Backup oder CSV aus Numbers). Einfügen geht auch.</p><div class="row"><label class="btn"><input type="file" id="fa" class="vh">Datei ergänzen</label><label class="btn"><input type="file" id="fr" class="vh">Datei ersetzen</label></div><textarea id="pt" rows="4" autocomplete="off" spellcheck="false" placeholder="Zeilen aus »Rohdaten« kopieren (Spalten Match ID bis Zustand, Kopfzeile optional) und hier einfügen"></textarea><div class="row"><button class="btn pri" id="pa">Ergänzen</button><button class="btn dng" id="pr">Alles ersetzen</button></div><label style="flex-direction:row;align-items:center"><input type="checkbox" id="fc" style="min-height:0;margin-right:8px">Bei gleicher ID auch andere Teams überschreiben</label><div class="row"><button class="btn" id="bs">Backup speichern</button><button class="btn" id="bk">Backup kopieren</button><button class="btn dng" id="rs">Auf eingebauten Stand</button></div></details>
@@ -368,6 +469,324 @@ function calc(Q,R,q,w,m){if(m!=='p')q=Math.round(q*100)/100;
  return{lo,hi,N,cl:x!==q,top,m}}
 function stats(q,w,m){m=m||MET;if(m!=='p')q=Math.round(q*100)/100;const k=m+'|'+q+'|'+w;
  return cache[k]||(cache[k]=m==='p'?calc(D.qp,D.rp,q,w,'p'):calc(D.q,D.r,q,w,'q'))}
+</script>
+<script id="statistik">
+// Reiter »Statistik«: immer Favorit gegen Underdog, nur 4c kennt Heim und Auswärts.
+// Einziger globaler Name ist QS. Aus der App benutzt: pct, esc, tn, ymd, D.
+const QS=(()=>{
+const MIN=30,WM='FIFA WM',NB=' ';
+const GF=[1.4,1.6,1.8,2,2.2,2.4],GX=[3.2,3.4,3.6,4,5];
+const K=['f','x','u'],KN=['Favoritensieg','Remis','Underdogsieg'],KW=['Favorit','Remis','Underdog'];
+const MON=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+
+// ---------- Zahlen und Texte ----------
+const NF=[0,1,2,3].map(d=>new Intl.NumberFormat('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d}));
+const fz=(v,d=0)=>{const s=NF[d].format(v).replace('-','−');return /[1-9]/.test(s)?s:s.replace('−','')};
+const fp=v=>fz(v*100,1)+NB+'%',fv=(v,d)=>(v>0&&/[1-9]/.test(fz(v,d))?'+':'')+fz(v,d);
+const fs=n=>fz(n)+NB+(n===1?'Spiel':'Spiele'),fg=n=>!n?'keine Spiele':fs(n)+(n<MIN?', wenig belastbar':'');
+const cap=s=>s[0].toUpperCase()+s.slice(1),und=a=>a.length>1?a.slice(0,-1).join(', ')+' und '+a.at(-1):a[0];
+const names=G=>['unter '+fz(G[0],2),...G.slice(1).map((g,i)=>fz(G[i],2)+'–'+fz(g-.01,2)),'ab '+fz(G.at(-1),2)];
+const NQ=names(GF),NX=names(GX);
+const bin=(G,v)=>{let i=0;while(i<G.length&&v>=G[i])i++;return i};
+const beiQ=i=>i===0?'unter Quote '+fz(GF[0],2):i===GF.length?'ab Quote '+fz(GF.at(-1),2):'bei Quote '+NQ[i];
+const zwei=s=>s.includes('–')?[s.split('–')[0]+'–',s.split('–')[1]]:s.split(' ');
+const tag=d=>new Date(Date.UTC(1899,11,30)+d*864e5);
+const dat=d=>d==null?'ohne Datum':tag(d).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'});
+const mon=d=>tag(d).getUTCFullYear()*12+tag(d).getUTCMonth();
+
+// ---------- Rechnen ----------
+const zahl=Number.isFinite;
+// Die einzige Stelle, an der Heim und Auswärts in Favorit und Underdog umgerechnet werden.
+function prep(G){return G.filter(g=>g.z==='gespielt').map(g=>{
+ const x={d:g.d,l:g.l,tore:zahl(g.th)&&zahl(g.ta),quoten:[g.q1,g.qx,g.q2].every(q=>zahl(q)&&q>1)};
+ if(!x.tore||!x.quoten)return x;
+ const h=x.heim=g.q1<=g.q2;
+ x.fav=h?g.h:g.a;x.und=h?g.a:g.h;x.f=h?g.th:g.ta;x.u=h?g.ta:g.th;x.r=x.f+':'+x.u;
+ x.q=h?[g.q1,g.qx,g.q2]:[g.q2,g.qx,g.q1];
+ const S=x.q.reduce((a,q)=>a+1/q,0);
+ x.mg=S-1;x.p=x.q.map(q=>1/q/S);x.o=x.f>x.u?0:x.f===x.u?1:2;
+ x.br=x.p.reduce((a,p,k)=>a+(p-(x.o===k))**2,0);
+ x.b=bin(GF,x.q[0]);x.bx=bin(GX,x.q[1]);return x})}
+function filt(A,F){
+ const Z=A.filter(x=>(!F.l||x.l===F.l)&&(F.von==null||x.d!=null&&x.d>=F.von)&&(F.bis==null||x.d!=null&&x.d<=F.bis));
+ return{R:Z.filter(x=>x.tore&&x.quoten&&(F.qv==null||x.q[0]>=F.qv)&&(F.qb==null||x.q[0]<=F.qb)),
+  ohneQ:Z.filter(x=>!x.quoten).length,ohneT:Z.filter(x=>x.quoten&&!x.tore).length}}
+const mean=(R,f)=>{let s=0;for(const x of R)s+=f(x);return s/R.length};
+const vari=(R,f)=>{const m=mean(R,f);return mean(R,x=>(f(x)-m)**2)};
+const quart=(R,f)=>{const Q=R.map(f).sort((a,b)=>a-b);return[pct(Q,.25),pct(Q,.75)]};
+const dT=x=>x.f-x.u;
+function agg(R){const n=R.length,a={R,n,low:n<MIN};if(!n)return a;
+ a.c=[0,1,2].map(k=>R.filter(x=>x.o===k).length);a.p=a.c.map(c=>c/n);
+ a.e=[0,1,2].map(k=>mean(R,x=>x.p[k]));
+ a.roi=[0,1,2].map(k=>mean(R,x=>x.o===k?x.q[k]-1:-1));
+ a.f=mean(R,x=>x.f);a.u=mean(R,x=>x.u);a.mg=mean(R,x=>x.mg);a.br=mean(R,x=>x.br);a.dt=mean(R,dT);
+ return a}
+const ligen=R=>[...new Set(R.map(x=>x.l))].map(l=>({t:l,...agg(R.filter(x=>x.l===l))}));
+const quoten=R=>NQ.map((t,i)=>({t,i,...agg(R.filter(x=>x.b===i))}));
+function monate(R){const m=new Map();let a=1/0,b=-1/0;
+ for(const x of R){if(x.d==null)continue;const k=mon(x.d);a=Math.min(a,k);b=Math.max(b,k);m.has(k)?m.get(k).push(x):m.set(k,[x])}
+ return m.size?Array.from({length:b-a+1},(_,i)=>{const k=a+i,j=Math.floor(k/12);return{m:k%12,j,t:MON[k%12]+' '+j,...agg(m.get(k)||[])}}):[]}
+// Ergebnisse nach Häufigkeit, bei Gleichstand das torärmere zuerst
+function erg(R){const m=new Map();for(const x of R)m.set(x.r,(m.get(x.r)||0)+1);
+ const t=r=>r.split(':').reduce((a,b)=>a+ +b,0);
+ return[...m].map(([r,c])=>({r,c,p:c/R.length})).sort((a,b)=>b.c-a.c||t(a.r)-t(b.r)||(a.r<b.r?-1:1))}
+const tops=R=>{const E=erg(R);return E.filter(e=>e.c===E[0].c).map(e=>e.r)};
+
+// ---------- Wann ist etwas ein Befund? ----------
+const klar=(d,se,k)=>se>0&&Math.abs(d)>=k*se;
+const seP=(p,n)=>Math.sqrt(p*(1-p)/n);
+const seD=(A,B,f)=>Math.sqrt(vari(A,f)/A.length+vari(B,f)/B.length);
+const gross=L=>L.filter(g=>!g.low);
+const best=(L,f)=>L.reduce((a,b)=>f(b)>f(a)?b:a);
+// Heim- gegen Auswärtsfavorit: Unterschied je Quotenbereich, nach Spielzahl gewichtet
+function heimAus(R){let z=0,w=0,v=0;
+ for(const g of quoten(R)){const H=g.R.filter(x=>x.heim),B=g.R.filter(x=>!x.heim);if(!H.length||!B.length)continue;
+  const k=H.length*B.length/g.n,p=g.p[0];z+=k*(agg(H).p[0]-agg(B).p[0]);w+=k;v+=k*p*(1-p)}
+ return w?{d:z/w,se:Math.sqrt(v)/w}:null}
+
+// ---------- Bausteine ----------
+let ctx;
+const tw=s=>{ctx??=document.createElement('canvas').getContext('2d');ctx.font='600 13px Barlow, sans-serif';return ctx.measureText(s).width};
+const r1=v=>Math.round(v*10)/10;
+const txt=(x,y,s,c='',a='start')=>`<text x="${r1(x)}" y="${r1(y)}" text-anchor="${a}" class="${c}">${esc(s)}</text>`;
+const line=(x,y,X,Y,c)=>`<path d="M${r1(x)} ${r1(y)}L${r1(X)} ${r1(Y)}" class="${c}"/>`;
+// Formen: Favorit Kreis, Remis Raute, Underdog Dreieck
+const form=(k,x,y,r,c='')=>k==='x'?`<path d="M${r1(x)} ${r1(y-r*1.25)}l${r1(r*1.25)} ${r1(r*1.25)}l${r1(-r*1.25)} ${r1(r*1.25)}l${r1(-r*1.25)} ${r1(-r*1.25)}z" class="${c}"/>`
+ :k==='u'?`<path d="M${r1(x)} ${r1(y-r*1.15)}l${r1(r*1.2)} ${r1(r*2.1)}h${r1(-r*2.4)}z" class="${c}"/>`:`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" class="${c}"/>`;
+// Balken von a nach b: am Ansatz eckig, am Datenende rund
+const balken=(a,b,y,h,c)=>{const s=b<a?-1:1,w=Math.abs(b-a),r=Math.min(4,w,h/2);
+ return`<path d="M${r1(a)} ${y}h${r1(s*(w-r))}q${s*r} 0 ${s*r} ${r}v${h-2*r}q0 ${r} ${-s*r} ${r}h${r1(-s*(w-r))}z" class="${c}"/>`};
+// Antippbares Element: Tooltip und Vorlesetext aus denselben Zeilen
+const mark=(inner,[x,y,w,h],t)=>`<g class="qm" role="img" tabindex="-1" aria-label="${esc(t.join(', '))}" data-t="${esc(t.join('\n'))}" data-c="${r1(x+w/2)},${r1(y+h/2)}">${inner}<rect class="qh" x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" rx="6"/></g>`;
+const svg=(W,H,b,o={})=>`<svg width="${W}" height="${Math.ceil(H)}" role="group" aria-label="Diagramm, Pfeiltasten wechseln zwischen den Werten"${o.near?' data-near="1"':''} data-cols="${o.cols||1}">${b}</svg>`;
+const leg=L=>`<div class="ql">${L.map(([k,t,c])=>`<span><svg width="16" height="14" aria-hidden="true">${k==='bar'?`<rect x="1" y="1" width="12" height="12" rx="3" class="${c}"/>`:k==='tick'?'<path d="M7 0v14" class="ls"/>':k==='line'||k==='dash'?`<path d="M0 7h16" class="${c} ${k==='dash'?'dash':''}"/>`:form(k,8,7,5,c)}</svg>${esc(t)}</span>`).join('')}</div>`;
+const LEG3=()=>leg(K.map((k,i)=>[k,KN[i],'c'+k]));
+const h4=(t,k)=>`<h4>${k?`<svg width="16" height="14" aria-hidden="true">${form(k,7,7,5,'c'+k)}</svg>`:''}${esc(t)}</h4>`;
+const schritt=(d,n)=>{const e=10**Math.floor(Math.log10(d/n));return[1,2,5,10].map(m=>m*e).find(m=>m>=d/n*.999)};
+function ticks(lo,hi,n=4){const s=schritt(hi-lo,n),o=[];for(let v=Math.ceil(lo/s-1e-9);v*s<=hi+s*1e-6;v++)o.push(v*s);return o}
+const BLASS=L=>L.some(e=>e.n&&e.low)?`<p class="o">Blasse Punkte: unter ${MIN} Spiele, wenig belastbar.</p>`:'';
+const oben=(m,n)=>{if(!(m>0))return 1;const s=schritt(m,n);return Math.ceil(m/s-1e-9)*s};
+
+// Zeilen mit gemeinsamer Zahlenachse. o: lo, hi, l und r = Rand, rh = Zeilenhöhe, links = Beschriftung links statt darüber
+function zeilen(W,L,o){const l=o.l||0,r=o.r??50,rh=o.rh||44,top=o.top||0,H=top+L.length*rh,X=v=>l+(v-o.lo)/((o.hi-o.lo)||1)*(W-l-r);
+ let b='';for(const v of o.ticks||[])b+=line(X(v),top,X(v),H,'lg')+txt(X(v),H+16,o.tf(v),'tm',X(v)<14?'start':X(v)>W-14?'end':'middle');
+ if(o.extra)b+=o.extra(X,top,H);
+ if(o.lo<=0&&!o.ohneNull)b+=line(X(0),top,X(0),H,o.null0?'l0':'la');
+ L.forEach((e,i)=>{const y=top+i*rh;
+  b+=mark((o.links?txt(0,y+rh/2+4,e.t,'tl'):`<text x="0" y="${y+15}" class="tl">${esc(e.t)}<tspan class="tm" dx="7">${esc(e.sub??fg(e.n))}</tspan></text>`)+(e.n?`<g class="${e.low?'low':''}">${o.draw(e,X,y+(o.links?0:21))}</g>`:''),[1,y+1,W-2,rh-2],e.n?e.tip:[e.t,'keine Spiele'])});
+ return svg(W,H+(o.ticks?22:4),b)}
+
+// Spalten mit gemeinsamer senkrechter Achse ab null. L[i].x = Beschriftung in höchstens zwei Zeilen
+function spalten(W,L,o){const l=o.l||36,r=o.r??10,top=26,h=o.h||170,st=(W-l-r)/L.length,X=i=>l+(i+.5)*st,Y=v=>top+h-v/o.hi*h;
+ let b='';for(const v of ticks(0,o.hi,4))b+=line(l,Y(v),W-r,Y(v),v?'lg':'la')+txt(l-7,Y(v)+4,o.tf(v),'tm','end');
+ L.forEach((e,i)=>e.x.forEach((s,j)=>{if(s)b+=txt(X(i),top+h+17+j*15,s,'tm','middle')}));
+ b+=o.draw(X,Y,st);
+ L.forEach((e,i)=>{if(e.n)b+=mark('',[X(i)-st/2,top,st,h],e.tip)});
+ return svg(W,top+h+38,b)+BLASS(L)}
+// Linie, die bei leeren Gruppen abbricht, mit Punkten (blass bei wenigen Spielen)
+function linie(L,f,X,Y,st,k,c,o={}){let d='',an=false,p='';
+ L.forEach((e,i)=>{if(!e.n){an=false;return}const x=X(i),y=Y(f(e)),allein=!an&&!L[i+1]?.n;d+=(an?'L':'M')+r1(x)+' '+r1(y);an=true;
+  if(st>=9||allein)p+=`<g class="${e.low?'low':''}">${form(k,x,y,4,'ring '+(o.hohl?'hohl s'+c:'c'+c))}</g>`});
+ return`<path d="${d}" class="ln s${c} ${o.hohl?'dash':''}"/>`+p}
+const monX=(L,W)=>{const e=Math.max(1,Math.ceil(30/((W-86)/L.length)));let j;return L.map((g,i)=>{const z=i%e===0,neu=z&&g.j!==j;if(neu)j=g.j;return{...g,x:z?[MON[g.m],neu?String(g.j):'']:[]}})};
+const letzte=(L,f,X,Y,t)=>{const i=L.findLastIndex(e=>e.n);return txt(X(i)+9,Y(f(L[i]))+4,t(f(L[i])),'tb')};
+
+// Heatmap: S = Spalten [{low}], Z = Zeilennamen, w(z,s) = {p: Anteil, s: Text, top: häufigstes, tip}
+function heat(W,S,Z,o){const l=o.l,top=o.top,ch=40,cw=(W-l)/S.length,C=Z.map((_,z)=>S.map((_,s)=>o.w(z,s))),voll=S.some(s=>!s.low),m=Math.max(...C.flatMap(r=>r.map((c,j)=>c.rest||voll&&S[j].low?0:c.p||0)));let b=o.kopf(l,cw);
+ Z.forEach((z,i)=>{b+=txt(l-7,top+i*ch+25,z,'tl','end');S.forEach((s,j)=>{const c=C[i][j],x=l+j*cw,y=top+i*ch;if(c.p==null)return;
+  const k=c.p&&!c.rest?Math.min(5,Math.floor(c.p/m*5.999)):0; // Farbskala aus belastbaren Spalten, kleine Gruppen werden gekappt
+  b+=mark(`<rect x="${r1(x+1)}" y="${y+1}" width="${r1(cw-2)}" height="${ch-2}" rx="4" class="${c.rest?'zone':'h'+k} ${s.low?'blass':''}"/>`+(c.top?[['rahmen',1.5],['innen',3.8]].map(([k,i])=>`<rect x="${r1(x+i)}" y="${y+i}" width="${r1(cw-2*i)}" height="${ch-2*i}" rx="4" class="${k}"/>`).join(''):'')+txt(x+cw/2,y+25,c.s,(k>2&&!s.low?'ti':'th')+(c.top?' fett':''),'middle'),[x,y,cw,ch],c.tip)})});
+ return`<div class="ql"><span>selten</span><span class="qsk">${[0,1,2,3,4,5].map(k=>`<svg width="20" height="12" aria-hidden="true"><rect width="19" height="12" rx="2" class="h${k}"/></svg>`).join('')}</span><span>häufig (bis ${fp(m)})</span></div>`+svg(W,top+Z.length*ch+2,b,{cols:S.length})}
+
+// ---------- Die 15 Diagramme ----------
+// t = neutrale Überschrift, h = Befund oder null, s = was gezeigt wird, d = Zeichnung in Breite W
+// R = gefilterte Spiele, alle = alle Spiele ohne Filter
+const C={};
+C['1a']={t:'So verteilen sich die Endergebnisse',
+ h(R){const p=fp(erg(R)[0].p),T=tops(R);return T.length>1?`${und(T)} sind die häufigsten Ergebnisse: je ${p} der Spiele`:`${T[0]} ist das häufigste Ergebnis: ${p} der Spiele`},
+ s:()=>'Anteil jedes Endergebnisses, Favoritentore gegen Underdogtore',
+ d(R,W){const low=R.length<MIN,T=tops(R),S=['0','1','2','3','4+'],Z=['0','1','2','3','4','5+'];
+  return heat(W,S.map(()=>({low})),Z,{l:30,top:44,kopf:(l,cw)=>txt(0,13,'↓ Tore Favorit','tm')+txt(W,13,'Tore Underdog →','tm','end')+S.map((s,j)=>txt(l+(j+.5)*cw,36,s,'tl','middle')).join(''),
+   w(z,s){const c=R.filter(x=>Math.min(x.f,5)===z&&Math.min(x.u,4)===s).length,p=c/R.length;return{p,s:c?fp(p):'0'+NB+'%',top:T.includes(Z[z]+':'+S[s]),tip:[`Favorit ${Z[z]} : ${S[s]} Underdog`,fs(c),fp(p)+' der Spiele']}}})}};
+C['1b']={t:'So häufig sind die einzelnen Ergebnisse',
+ L(R,alle){const m=new Map(erg(R).map(e=>[e.r,e.c])),E=erg(alle),L=E.slice(0,12).map(e=>({t:e.r,a:e.c,c:m.get(e.r)||0}));
+  if(E.length>12)L.push({t:'Sonstige',a:L.reduce((s,e)=>s-e.a,alle.length),c:L.reduce((s,e)=>s-e.c,R.length)});
+  return L.map(e=>({...e,n:alle.length,pa:e.a/alle.length,p:e.c/R.length}))},
+ h(R,alle){const L=this.L(R,alle).filter(e=>e.t!=='Sonstige'),n=R.length;
+  if(n===alle.length)return`Die ${L.length} häufigsten Ergebnisse machen ${fp(L.reduce((s,e)=>s+e.pa,0))} aller Spiele aus`;
+  const e=best(L,e=>Math.abs(e.p-e.pa)/(seP(e.pa,n)||1));
+  return klar(e.p-e.pa,seP(e.pa,n),3)?`${e.t} ist in der Auswahl ${e.p>e.pa?'häufiger':'seltener'}: ${fp(e.p)} statt ${fp(e.pa)}`:'Die Auswahl hat ähnliche Ergebnisse wie alle Spiele, kein klarer Unterschied'},
+ s:(R,alle)=>'Anteil je Endergebnis (Favorit:Underdog)'+(R.length===alle.length?'. Kein Filter schränkt die Spiele ein, deshalb stehen hier nur die Balken für alle Spiele. Zum Vergleichen oben filtern':', jeweils in Prozent der eigenen Gruppe'),
+ d(R,W,alle){const v=R.length!==alle.length,L=this.L(R,alle);
+  for(const e of L)e.tip=[e.t==='Sonstige'?'Sonstige Ergebnisse':e.t,`Alle Spiele: ${fp(e.pa)}, ${fs(e.a)}`,...(v?[`Auswahl: ${fp(e.p)}, ${fs(e.c)}`,`Differenz: ${fv((e.p-e.pa)*100,1)} Prozentpunkte`]:[])];
+  return leg([['bar',`Alle Spiele (${fz(alle.length)})`,'ca'],...(v?[['bar',`Auswahl (${fg(R.length)})`,'cm']]:[])])+
+   zeilen(W,L,{lo:0,hi:Math.max(...L.map(e=>Math.max(e.p,e.pa))),l:62,r:54,links:true,draw:(e,X,y)=>v?balken(X(0),X(e.pa),y+7,13,'ca')+txt(X(e.pa)+6,y+18,fp(e.pa),'tm')+`<g class="${R.length<MIN?'low':''}">${balken(X(0),X(e.p),y+23,13,'cm')}</g>`+txt(X(e.p)+6,y+34,fp(e.p),'tb')
+    :balken(X(0),X(e.pa),y+13,18,'ca')+txt(X(e.pa)+6,y+26,fp(e.pa),'tb')})}};
+C['1c']={t:'So gehen die Spiele je Liga aus',
+ h(R){const L=ligen(R),G=gross(L);if(L.length===1)return`${L[0].t}: Favoriten gewinnen ${fp(L[0].p[0])} der Spiele`;if(G.length<2)return null;
+  const b=best(G,g=>g.p[0]),Q=R.filter(x=>x.l!==b.t),q=mean(Q,x=>x.o===0),p=mean(R,x=>x.o===0);
+  return klar(b.p[0]-q,Math.sqrt(p*(1-p)*(1/b.n+1/Q.length)),3)?`${b.t}: Favoriten gewinnen ${fp(b.p[0])}, in den anderen Ligen ${fp(q)}`:`Favoriten gewinnen je nach Liga ${fp(best(G,g=>-g.p[0]).p[0])} bis ${fp(b.p[0])}, kein klarer Unterschied`},
+ s:()=>'Anteil von Favoritensieg, Remis und Underdogsieg je Liga, meiste Favoritensiege oben',
+ d(R,W){const L=ligen(R).sort((a,b)=>b.p[0]-a.p[0]);for(const e of L)e.tip=[e.t,...KN.map((k,i)=>`${k}: ${fp(e.p[i])}, ${fs(e.c[i])}`),fg(e.n)];
+  return LEG3()+zeilen(W,L,{lo:0,hi:1,r:0,rh:48,ohneNull:true,draw(e,X,y){let a=0,o='';
+   e.p.forEach((p,i)=>{if(!p)return;const x=X(a),w=Math.max(1,X(a+p)-x-(a+p<.9999?2:0)),s=fp(p),t=tw(s),c=(e.low?'th':'i'+K[i])+' fett';a+=p;
+    o+=`<rect x="${r1(x)}" y="${y}" width="${r1(w)}" height="22" rx="4" class="c${K[i]}"/>`+(w>=t+28?form(K[i],x+12,y+11,4,c)+txt(x+21,y+15.5,s,c):w>=t+8?txt(x+w/2,y+15.5,s,c,'middle'):w>=tw(fz(p*100,1))+6?txt(x+w/2,y+15.5,fz(p*100,1),c,'middle'):'')});
+   return o}})}};
+C['1d']={t:'So viele Tore schießen Favoriten und Underdogs',
+ h:R=>`Favoriten schießen im Schnitt ${fz(mean(R,x=>x.f),2)} Tore, Underdogs ${fz(mean(R,x=>x.u),2)}`,
+ s:()=>'Tore pro Spiel, getrennt nach Favorit und Underdog, je Liga (meiste Tore oben) und nach Monat',
+ d(R,W){const L=ligen(R).sort((a,b)=>b.f+b.u-a.f-a.u),M=monX(monate(R),W),mx=G=>Math.max(...G.filter(e=>e.n).map(e=>Math.max(e.f,e.u)));
+  for(const e of[...L,...M])if(e.n)e.tip=[e.t,`Favorit: ${fz(e.f,2)} Tore`,`Underdog: ${fz(e.u,2)} Tore`,`zusammen: ${fz(e.f+e.u,2)}`,fg(e.n)];
+  return leg([['f','Favorit','cf'],['u','Underdog','cu']])+h4('Je Liga')+zeilen(W,L,{lo:0,hi:mx(L),r:44,rh:56,draw:(e,X,y)=>['f','u'].map((k,i)=>balken(X(0),X(e[k]),y+i*15,13,'c'+k)+txt(X(e[k])+6,y+i*15+11,fz(e[k],2),'tb')).join('')})+
+   (M.length?h4('Nach Monat')+spalten(W,M,{hi:oben(mx(M),4),r:44,tf:v=>fz(v,1),draw:(X,Y,st)=>['f','u'].map(k=>linie(M,e=>e[k],X,Y,st,k,k)+letzte(M,e=>e[k],X,Y,v=>fz(v,2))).join('')}):'')}};
+
+C['2a']={t:'Erwartet und tatsächlich im Vergleich',wide:true,
+ P:R=>quoten(R).filter(g=>g.n).flatMap(g=>[0,1,2].map(k=>({k,i:g.i,n:g.n,low:g.low,e:g.e[k],p:g.p[k],z:(g.p[k]-g.e[k])/seP(g.e[k],g.n)}))),
+ top(R){const P=gross(this.P(R));return P.length?best(P,p=>Math.abs(p.z)):null},
+ h(R){const b=this.top(R);return!b?null:Math.abs(b.z)>=3?`${KN[b.k]} bei Favoritenquote ${NQ[b.i]}: ${fp(b.p)} statt erwarteter ${fp(b.e)}`:'Die Ergebnisse passen zu den Quoten, kein klarer Unterschied'},
+ s:()=>'Je Quotenbereich ein Punkt: waagerecht die erwartete Wahrscheinlichkeit aus den Quoten, senkrecht die tatsächliche Häufigkeit. Auf der Linie wären beide gleich. Größerer Punkt = mehr Spiele. Jedes Feld zeigt nur den belegten Ausschnitt der Achsen',
+ d(R,W){const A=this.P(R),t=this.top(R),br=W>=700?Math.floor((W-56)/3):W,mx=Math.max(...A.map(p=>p.n));
+  return`<div class="q3">${[0,1,2].map(k=>{const P=A.filter(p=>p.k===k).sort((a,b)=>b.n-a.n),V=P.flatMap(p=>[p.e,p.p]),lo=Math.max(0,Math.floor(Math.min(...V)*10-.15)/10),hi=Math.min(1,Math.ceil(Math.max(...V)*10+.3)/10),l=40,B=Math.min(br,340)*.72,X=v=>l+(v-lo)/(hi-lo)*(br-l-14),Y=v=>8+B-(v-lo)/(hi-lo)*B;
+   let b=`<path d="M${l} ${r1(Y(lo))}L${r1(X(hi))} ${r1(Y(hi))}H${l}z" class="zone"/>`;
+   for(const v of ticks(lo,hi,4))b+=line(X(v),Y(lo),X(v),Y(hi),'lg')+line(l,Y(v),X(hi),Y(v),'lg')+txt(l-7,Y(v)+4,fz(v*100)+NB+'%','tm','end')+txt(X(v),Y(lo)+17,fz(v*100)+NB+'%','tm',X(v)>br-20?'end':'middle');
+   b+=line(l,Y(lo),X(hi),Y(hi),'ls')+txt(l+8,25,'häufiger als erwartet','tl')+txt(l+8,42,'↑ tatsächlich','tm')+txt(X(hi)-6,Y(lo)-9,'seltener als erwartet','tl','end')+txt(X(hi),Y(lo)+34,'erwartet →','tm','end');
+   b+=P.map(p=>{const x=X(p.e),y=Y(p.p);return mark(`<g class="${p.low?'low':''}">${form(K[k],x,y,3+4*Math.sqrt(p.n/mx),'ring c'+K[k])}</g>`,[x-21,y-21,42,42],[`${KN[k]}, Quote ${NQ[p.i]}`,`tatsächlich ${fp(p.p)}`,`erwartet ${fp(p.e)}`,`${fv((p.p-p.e)*100,1)} Prozentpunkte`,fg(p.n)])}).join('');
+   if(t&&t.k===k&&Math.abs(t.z)>=3){const s='Quote '+NQ[t.i],o=X(t.e)-15-tw(s)>l;b+=txt(X(t.e)+(o?-13:13),Y(t.p)+4,s,'tb',o?'end':'start')}
+   return`<div>${h4(KN[k],K[k])}${svg(br,B+48,b,{near:1})}</div>`}).join('')}</div>`+BLASS(A)}};
+C['2b']={t:'So oft gewinnen Favoriten',
+ h(R){const a=agg(R),s=fp(a.p[0]),e=fp(a.e[0]);return klar(a.p[0]-a.e[0],seP(a.e[0],a.n),2)?`Favoriten gewinnen ${s}, erwartet waren ${e}`:`Favoriten gewinnen etwa so oft wie erwartet: ${s}, erwartet ${e}`},
+ s:()=>'Favoritensiege in Prozent nach Favoritenquote und je Liga, der Strich zeigt den erwarteten Wert aus den Quoten',
+ d(R,W){const Q=quoten(R),L=ligen(R).sort((a,b)=>b.p[0]-a.p[0]),hi=Math.max(...[...Q,...L].filter(e=>e.n).map(e=>Math.max(e.p[0],e.e[0])));
+  const z=G=>{for(const e of G)if(e.n)e.tip=[e.t,`Favoritensiege: ${fp(e.p[0])}, ${fs(e.c[0])}`,`erwartet: ${fp(e.e[0])}`,`${fv((e.p[0]-e.e[0])*100,1)} Prozentpunkte`,fg(e.n)];
+   return zeilen(W,G,{lo:0,hi,r:56,draw:(e,X,y)=>balken(X(0),X(e.p[0]),y,16,'cf')+line(X(e.e[0]),y-3,X(e.e[0]),y+19,'halo')+line(X(e.e[0]),y-3,X(e.e[0]),y+19,'ls')+txt(X(Math.max(e.p[0],e.e[0]))+8,y+13,fp(e.p[0]),'tb')})};
+  return leg([['bar','tatsächlich','cf'],['tick','erwartet']])+h4('Nach Favoritenquote')+z(Q)+h4('Je Liga')+z(L)}};
+C['2c']={t:'Underdogsiege mit der höchsten Quote',
+ L:R=>R.filter(x=>x.o===2).sort((a,b)=>b.q[2]-a.q[2]||(b.d||0)-(a.d||0)).slice(0,10),
+ h(R){const x=this.L(R)[0];return x?`${x.und} gewann als Underdog gegen ${x.fav}, Quote ${fz(x.q[2],2)}`:null},
+ s:()=>'Die größten Überraschungen: bis zu 10 Underdogsiege mit der höchsten Quote, Ergebnis als Favorit:Underdog',
+ d(R){const L=this.L(R);return L.length?`<table class="qt"><thead><tr><th scope="col">Favorit gegen Underdog</th><th scope="col">Ergebnis</th><th scope="col">Quote</th></tr></thead><tbody>${L.map(x=>`<tr><td>${esc(x.fav)} gegen <b>${esc(x.und)}</b><span>${dat(x.d)}, ${esc(x.l)}</span></td><td>${x.r}</td><td><b>${fz(x.q[2],2)}</b></td></tr>`).join('')}</tbody></table>`:'<p class="msg">Kein Underdogsieg in dieser Auswahl.</p>'}};
+C['2d']={t:'So berechenbar sind die Ligen',
+ h(R){const L=ligen(R),G=gross(L),f=x=>x.br;if(L.length===1)return`${L[0].t}: Brier-Score ${fz(L[0].br,3)}, reines Raten wäre 0,667`;if(G.length<2)return null;
+  const b=best(G,g=>-g.br),Q=R.filter(x=>x.l!==b.t);
+  return klar(b.br-mean(Q,f),seD(b.R,Q,f),3)?`${b.t} ist am berechenbarsten: Brier-Score ${fz(b.br,3)}, andere Ligen ${fz(mean(Q,f),3)}`:`Der Brier-Score liegt je nach Liga bei ${fz(b.br,3)} bis ${fz(best(G,g=>g.br).br,3)}, kein klarer Unterschied`},
+ s:()=>'Brier-Score je Liga, niedriger ist besser. Er misst, wie weit die Quoten im Schnitt neben dem Ausgang lagen: 0 wäre immer richtig vorhergesagt, 0,667 ist reines Raten',
+ d(R,W){const L=ligen(R).sort((a,b)=>a.br-b.br),V=L.map(e=>e.br),lo=Math.max(0,Math.floor(Math.min(...V,.6)*20-1)/20),hi=Math.ceil(Math.max(...V,.667)*20+.2)/20;
+  for(const e of L)e.tip=[e.t,`Brier-Score ${fz(e.br,3)}`,`${fz(Math.abs(e.br-2/3),3)} ${e.br<2/3?'besser':'schlechter'} als reines Raten`,fg(e.n)];
+  return zeilen(W,L,{lo,hi,l:4,r:52,top:22,ticks:ticks(lo,hi,W<400?3:5),tf:v=>fz(v,2),draw:(e,X,y)=>line(X(lo),y+9,X(hi),y+9,'lg')+form('f',X(e.br),y+9,6,'ring cm')+(r=>txt(X(e.br)+(r?11:-11),y+13,fz(e.br,3),'tb',r?'start':'end'))(e.br>2/3||X(e.br)<60),extra:(X,t,H)=>line(X(2/3),t,X(2/3),H,'ls')+txt(Math.max(56,Math.min(W-56,X(2/3))),14,'reines Raten 0,667','tm','middle')})}};
+
+C['3a']={t:'So hoch ist die Buchmachermarge',
+ h(R){const L=ligen(R),G=gross(L);if(L.length===1)return`${L[0].t}: Die Marge liegt im Schnitt bei ${fp(L[0].mg)}`;if(G.length<2)return null;
+  const a=best(G,g=>-g.mg),b=best(G,g=>g.mg);return`Günstigste Liga ist ${a.t} mit ${fp(a.mg)} Marge, teuerste ${b.t} mit ${fp(b.mg)}`},
+ s:()=>'Durchschnittliche Marge des Buchmachers je Liga (niedrigste oben) und nach Monat',
+ d(R,W){const L=ligen(R).sort((a,b)=>a.mg-b.mg),M=monX(monate(R),W);for(const e of[...L,...M])if(e.n)e.tip=[e.t,`Marge ${fz(e.mg*100,2)}${NB}%`,fg(e.n)];
+  return h4('Je Liga')+zeilen(W,L,{lo:0,hi:Math.max(...L.map(e=>e.mg)),draw:(e,X,y)=>balken(X(0),X(e.mg),y,16,'cm')+txt(X(e.mg)+6,y+13,fp(e.mg),'tb')})+
+   (M.length?h4('Nach Monat')+spalten(W,M,{hi:oben(Math.max(...M.filter(e=>e.n).map(e=>e.mg)),4),r:50,tf:v=>fz(v*100)+NB+'%',draw:(X,Y,st)=>linie(M,e=>e.mg,X,Y,st,'f','m')+letzte(M,e=>e.mg,X,Y,fp)}):'')}};
+C['3b']={t:'So hängt die Marge von der Favoritenquote ab',
+ // unter einem halben Prozentpunkt ist ein Unterschied belanglos, auch wenn er kein Zufall ist
+ h(R){const G=gross(quoten(R));if(G.length<2)return null;const a=best(G,g=>g.mg),b=best(G,g=>-g.mg);
+  return a.mg-b.mg>=.005&&klar(a.mg-b.mg,seD(a.R,b.R,x=>x.mg),3)?`${cap(beiQ(a.i))} ist die Marge am höchsten: ${fp(a.mg)}, am niedrigsten ${beiQ(b.i)}: ${fp(b.mg)}`:`Die Marge ist in allen Quotenbereichen ähnlich: ${fp(b.mg)} bis ${fp(a.mg)}`},
+ s:()=>'Linie = durchschnittliche Marge in Prozent nach Favoritenquote, Band = die mittleren 50 Prozent der Spiele',
+ d(R,W){const L=quoten(R).map(e=>({...e,x:zwei(e.t),q:e.n?quart(e.R,x=>x.mg):null}));
+  for(const e of L)if(e.n)e.tip=['Favoritenquote '+e.t,`Marge im Schnitt ${fz(e.mg*100,2)}${NB}%`,`mittlere 50 Prozent: ${fz(e.q[0]*100,2)} bis ${fz(e.q[1]*100,2)}${NB}%`,fg(e.n)];
+  return leg([['line','Durchschnitt','ln sm'],['bar','mittlere 50 Prozent','band']])+spalten(W,L,{hi:oben(Math.max(...L.filter(e=>e.n).map(e=>Math.max(e.mg,e.q[1])))*1.1,4),h:210,tf:v=>fz(v*100)+NB+'%',draw(X,Y,st){let b='';
+   for(let i=0;i<L.length;i++){if(!L[i].n)continue;let j=i;while(L[j+1]?.n)j++;
+    // eine einzelne Gruppe bekommt ein schmales Feld statt eines unsichtbaren Bandes
+    const P=i===j?[[X(i)-7,L[i].q],[X(i)+7,L[i].q]]:L.slice(i,j+1).map((e,k)=>[X(i+k),e.q]),z=s=>P.map(([x,q])=>r1(x)+' '+r1(Y(q[s])));
+    b+=`<path d="M${z(1).join('L')}L${z(0).reverse().join('L')}z" class="band"/>`;i=j}
+   return b+linie(L,e=>e.mg,X,Y,st,'f','m')+L.map((e,i)=>e.n?txt(X(i),Y(Math.max(e.mg,e.q[1]))-10,fz(e.mg*100,1),'tb','middle'):'').join('')}})}};
+C['3c']={t:'Rückblick auf Wetten mit je 1 Euro Einsatz',wide:true,
+ h(R){const r=agg(R).roi,o=[0,1,2].sort((a,b)=>r[b]-r[a]),g=o.filter(k=>r[k]>0),c=k=>`${fz(Math.abs(r[k])*100,1)} Cent pro Euro`;
+  return!g.length?`Alle drei Wetten hätten Geld verloren, am wenigsten ${KW[o[0]]}: ${c(o[0])}`:g.length===1?`Nur Wetten auf ${KW[g[0]]} hätten Gewinn gebracht: ${c(g[0])}`:`${g.length===3?'Alle drei Wetten':'Wetten auf '+und(g.map(k=>KW[k]))} hätten Gewinn gebracht, am meisten ${KW[g[0]]}: ${c(g[0])}`},
+ s:()=>'Durchschnittlicher Gewinn oder Verlust in Cent pro 1 Euro Einsatz, gesamt und nach Favoritenquote',
+ fuss:'Einzelne hohe Quoten können das Ergebnis verzerren. Das ist ein Rückblick und keine Wettempfehlung. Steuern und Gebühren sind nicht eingerechnet.',
+ d(R,W){const Q=[{t:'Gesamt',...agg(R)},...quoten(R)],V=Q.filter(e=>e.n).flatMap(e=>e.roi),lo=Math.min(0,...V),hi=Math.max(0,...V),br=W>=700?Math.floor((W-56)/3):W;
+  return`<div class="q3">${[0,1,2].map(k=>`<div>${h4('Wette auf '+KW[k],K[k])}${zeilen(br,Q.map(e=>({...e,tip:e.n?[`Wette auf ${KW[k]}, ${e.t==='Gesamt'?'gesamt':'Quote '+e.t}`,`${fv(e.roi[k]*100,1)} Cent pro Euro`,`${fs(e.c[k])} gewonnen`,fg(e.n)]:null})),{lo,hi,l:58,r:58,null0:true,draw(e,X,y){const v=e.roi[k];return balken(X(0),X(v),y,16,'c'+K[k])+line(X(0),y-3,X(0),y+19,'l0')+txt(X(v)+(v<0?-6:6),y+13,fv(v*100,1),'tb',v<0?'end':'start')}})}</div>`).join('')}</div>`}};
+
+C['4a']={t:'Ergebnisse nach Favoritenquote',
+ // Das häufigste Ergebnis jedes Bereichs ist immer dabei, aufgefüllt auf 12 mit den insgesamt häufigsten
+ Z(R){const E=erg(R).map(e=>e.r),T=new Set(quoten(R).filter(g=>g.n).map(g=>tops(g.R)[0]));for(const r of E)if(T.size<12)T.add(r);return E.filter(r=>T.has(r))},
+ h(R){const G=gross(quoten(R));if(!G.length)return null;const a=G[0],b=G.at(-1),A=tops(a.R),B=tops(b.R),ist=T=>T.length>1?'sind':'ist',art=T=>T.length>1?'die häufigsten Ergebnisse':'das häufigste Ergebnis';
+  return a!==b&&A.join()===B.join()?`${und(A)} ${ist(A)} ${beiQ(a.i)} und ${beiQ(b.i)} ${art(A)}`:`${cap(beiQ(b.i))} ${ist(B)} ${und(B)} ${art(B)}`+(a===b?'':`, ${beiQ(a.i)} ${ist(A)} es ${und(A)}`)},
+ s:()=>'Anteil der Endergebnisse (Favorit:Underdog) in Prozent je Favoritenquote, jede Spalte ergibt 100. Rahmen und fette Zahl = häufigstes Ergebnis im Bereich',
+ d(R,W){const S=quoten(R),Z=this.Z(R),da=new Set(Z),T=S.map(g=>g.n?tops(g.R):[]);if(erg(R).length>Z.length)Z.push('Sonstige');
+  return heat(W,S,Z,{l:60,top:52,kopf:(l,cw)=>txt(0,13,'Quote','tm')+txt(0,43,'Spiele','tm')+S.map((g,j)=>zwei(g.t).map((s,i)=>txt(l+(j+.5)*cw,13+i*14,s,cw<34?'tm':'tl','middle')).join('')+txt(l+(j+.5)*cw,43,fz(g.n)+(g.low?'*':''),'tm','middle')).join(''),
+   w(z,s){const g=S[s],rest=z>=da.size;if(!g.n)return{p:null};const c=g.R.filter(x=>rest?!da.has(x.r):x.r===Z[z]).length,p=c/g.n;return{p,rest,s:p===1?'100':c?fz(p*100,1):'0',top:T[s].includes(Z[z]),tip:[`${Z[z]} bei Quote ${g.t}`,fp(p)+' der Spiele',`${fz(c)} von ${fg(g.n)}`]}}})+(S.some(g=>g.low)?`<p class="o">* unter ${MIN} Spiele: blass gezeichnet und wenig belastbar</p>`:'')}};
+C['4b']={t:'Remis erwartet und tatsächlich',
+ h(R){const a=agg(R),p=fp(a.p[1]),e=fp(a.e[1]);return klar(a.p[1]-a.e[1],seP(a.e[1],a.n),2)?`Remis kommen ${a.p[1]>a.e[1]?'häufiger':'seltener'} vor als erwartet: ${p} statt ${e}`:`Remis kommen etwa so oft vor wie erwartet: ${p}, erwartet ${e}`},
+ s:()=>'Remisanteil in Prozent nach Remisquote: gestrichelt aus den Quoten erwartet, durchgezogen tatsächlich',
+ d(R,W){const L=NX.map((t,i)=>({t,x:zwei(t),...agg(R.filter(x=>x.bx===i))}));for(const e of L)if(e.n)e.tip=['Remisquote '+e.t,`tatsächlich ${fp(e.p[1])}, ${fs(e.c[1])}`,`erwartet ${fp(e.e[1])}`,fg(e.n)];
+  return leg([['line','tatsächlich','ln sx'],['dash','erwartet','ln sx']])+spalten(W,L,{hi:Math.min(1,oben(Math.max(...L.filter(e=>e.n).map(e=>Math.max(e.p[1],e.e[1])))*1.1,4)),l:42,h:210,tf:v=>fz(v*100)+NB+'%',
+   draw:(X,Y,st)=>linie(L,e=>e.e[1],X,Y,st,'x','x',{hohl:1})+linie(L,e=>e.p[1],X,Y,st,'x','x')+L.map((e,i)=>e.n?txt(X(i),Y(e.p[1])+(e.p[1]>=e.e[1]||e.p[1]<.05?-12:21),fz(e.p[1]*100,1),'tb','middle'):'').join('')})}};
+C['4c']={t:'Heimfavoriten und Auswärtsfavoriten im Vergleich',sel:R=>R.filter(x=>x.l!==WM),leer:'WM-Spiele zählen hier nicht, weil dort die meisten Teams auf neutralem Platz spielten. In dieser Auswahl bleibt nichts übrig.',
+ h(R){const H=R.filter(x=>x.heim).length,v=heimAus(R);if(Math.min(H,R.length-H)<MIN||!v)return null;
+  return klar(v.d,v.se,2)?`${v.d>0?'Heimfavoriten':'Auswärtsfavoriten'} gewinnen bei gleicher Quote häufiger: ${fz(Math.abs(v.d)*100,1)} Prozentpunkte mehr`:'Heim- und Auswärtsfavoriten schneiden bei gleicher Quote ähnlich ab'},
+ s:()=>'Favoritensiege in Prozent und durchschnittliche Tordifferenz im selben Quotenbereich, ohne WM-Spiele (neutraler Platz)',
+ d(R,W){const Q=quoten(R).map(e=>{const H=agg(e.R.filter(x=>x.heim)),B=agg(e.R.filter(x=>!x.heim)),low=H.low||B.low;return{...e,H,B,sub:!e.n?'keine Spiele':`${fz(H.n)} Heim, ${fz(B.n)} Auswärts${low?', wenig belastbar':''}`}});
+  const pan=(f,zf,af,einh)=>{const V=Q.flatMap(e=>[e.H,e.B]).filter(a=>a.n).map(f),lo=Math.min(0,...V),hi=Math.max(.01,...V);
+   return zeilen(W,Q.map(e=>({...e,low:false,tip:e.n?['Favoritenquote '+e.t,...[['Heimfavorit',e.H],['Auswärtsfavorit',e.B]].map(([n,a])=>`${n}: ${a.n?zf(f(a))+einh+', ':''}${fg(a.n)}`)]:null})),{lo,hi,l:54,r:56,ticks:ticks(lo,hi,4),tf:af,draw(e,X,y){const P=[[e.H,'cf'],[e.B,'hohl sf']].filter(p=>p[0].n).map(([a,c])=>({x:X(f(a)),s:zf(f(a)),b:`<g class="${a.low?'low':''}">${form('f',X(f(a)),y+9,5.5,'ring '+c)}</g>`})).sort((a,b)=>a.x-b.x),[a,b]=P;
+    return(b?line(a.x,y+9,b.x,y+9,'lp'):'')+P.map(p=>p.b).join('')+(b?txt(a.x-11,y+13,a.s,'tb','end'):'')+txt((b||a).x+11,y+13,(b||a).s,'tb')}})};
+  return leg([['f','Heimfavorit','cf'],['f','Auswärtsfavorit','hohl sf']])+h4('Favoritensiege in Prozent')+pan(a=>a.p[0],fp,v=>fz(v*100)+NB+'%','')+h4('Durchschnittliche Tordifferenz')+pan(a=>a.dt,v=>fv(v,2),v=>fv(v,1),' Tore')}};
+C['4d']={t:'Tordifferenz aus Sicht des Favoriten',
+ h(R){const G=gross(quoten(R));if(!G.length)return null;const a=G[0],b=G.at(-1),s=v=>`${fz(Math.abs(v),2)} Tore ${v<0?'zurück':'vorn'}`;
+  return`${cap(beiQ(a.i))} liegen Favoriten im Schnitt ${s(a.dt)}`+(a===b?'':`, ${beiQ(b.i)} `+(a.dt<0===b.dt<0?`sind es ${fz(Math.abs(b.dt),2)}`:`liegen sie ${s(b.dt)}`))},
+ s:()=>'Punkt = durchschnittliche Tordifferenz des Favoriten, Balken = die mittleren 50 Prozent der Spiele',
+ d(R,W){const L=quoten(R),V=L.filter(e=>e.n),g=v=>fv(v,v%1?2:0);for(const e of V){e.q=quart(e.R,dT);e.tip=['Favoritenquote '+e.t,`im Schnitt ${fv(e.dt,2)} Tore`,`mittlere 50 Prozent: ${g(e.q[0])} bis ${g(e.q[1])} Tore`,fg(e.n)]}
+  const lo=Math.floor(Math.min(-1,...V.map(e=>Math.min(e.dt,e.q[0])))),hi=Math.ceil(Math.max(1,...V.map(e=>Math.max(e.dt,e.q[1]))));
+  return leg([['f','Durchschnitt','cf'],['bar','mittlere 50 Prozent','cf hell']])+zeilen(W,L,{lo,hi,l:8,r:52,null0:true,ticks:ticks(lo,hi,hi-lo>8?5:hi-lo),tf:v=>fv(v,0),draw:(e,X,y)=>`<rect x="${r1(X(e.q[0])-2)}" y="${y+1}" width="${r1(X(e.q[1])-X(e.q[0])+4)}" height="16" rx="4" class="cf hell"/>`+form('f',X(e.dt),y+9,5.5,'ring cf')+txt(X(Math.max(e.q[1],e.dt))+10,y+13,fv(e.dt,2),'tb')})}};
+
+const kopf=(id,R,alle)=>R.length<MIN?C[id].t:C[id].h(R,alle)||C[id].t;
+
+// ---------- Oberfläche ----------
+const SEC=[['Ergebnisse und Tore',[['1a','1b'],['1c','1d']],'<path d="M5 20V9M12 20V4M19 20v-7"/>'],
+ ['Quoten gegen Realität',[['2a'],['2b'],['2c','2d']],'<path d="M4 20 20 4"/><circle cx="7.5" cy="8.5" r="1.5"/><circle cx="16.5" cy="15.5" r="1.5"/>'],
+ ['Buchmachermarge',[['3a'],['3b'],['3c']],'<path d="m5 19 14-14"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>'],
+ ['Hilfe beim Tippen',[['4a','4b'],['4c','4d']],'<path d="M4 20h4L19 9l-4-4L4 16z"/>']];
+let ref=null,A=[],alle=[],R=[],alt=[],breite=0,timer,tip;
+const el=s=>document.querySelector(s),FI=['#qsl','#qsv','#qsb','#qqv','#qqb'];
+function lies(){const F={l:el('#qsl').value,von:ymd(el('#qsv').value),bis:ymd(el('#qsb').value)},f=[];
+ for(const[id,k]of[['#qqv','qv'],['#qqb','qb']]){const s=el(id).value.trim(),v=s?tn(s):null,bad=s!==''&&!(v>0);
+  el(id).setAttribute('aria-invalid',bad);if(bad)f.push(`»${s}« ist keine Quote und wird nicht angewendet. Beispiel: 1,80`);else F[k]=v}
+ if(F.von!=null&&F.bis!=null&&F.von>F.bis)f.push('Das Datum »von« liegt nach dem Datum »bis«.');
+ if(F.qv!=null&&F.qb!=null&&F.qv>F.qb)f.push('Die Quote »von« ist größer als die Quote »bis«.');
+ el('#qse').textContent=f.join(' ');el('#qse').hidden=!f.length;return F}
+function rechne(){zu();ls.set('qt_sf',FI.map(id=>el(id).value));const e=filt(A,lies()),a=agg(e.R),leer=!e.R.length,aus=`${fz(e.ohneQ)} ohne vollständige Quoten ausgelassen`+(e.ohneT?`, ${fz(e.ohneT)} ohne Torzahlen`:'');R=e.R;alt=[1,1,1,1];
+ el('#qsk').innerHTML=leer?`<div class="msg"><p>${A.length?'Keine Spiele für diese Filter.':'Noch keine gespielten Spiele in den Daten.'}${e.ohneQ||e.ohneT?' '+aus+'.':''}</p><button class="btn" id="qsr2">Filter zurücksetzen</button></div>`
+  :[['Spiele',fz(a.n),aus],['Favoritensiege',fp(a.p[0]),`${fz(a.c[0])} von ${fs(a.n)}`],['Tore pro Spiel',fz(a.f+a.u,2),'beide Teams zusammen'],['Durchschnittliche Marge',fp(a.mg),'Aufschlag des Buchmachers']].map(([l,v,s])=>`<div class="box"><p>${l}</p><b>${v}</b><span>${s}${a.low&&l!=='Spiele'?', wenig belastbar':''}</span></div>`).join('');
+ el('#qsa').hidden=leer;male()}
+// Zeichnet nur offene Abschnitte, die seit dem letzten Filterwechsel veraltet sind
+function male(){if(R.length)document.querySelectorAll('#qsa details').forEach((d,i)=>{if(!d.open||!alt[i])return;alt[i]=0;
+ d.querySelectorAll('article').forEach(c=>{const id=c.dataset.c,k=C[id],Z=k.sel?k.sel(R):R;
+  c.innerHTML=Z.length?`<h3>${esc(kopf(id,Z,alle))}</h3><p class="o">${esc(k.s(Z,alle))}. ${cap(fg(Z.length))}.</p>${k.d(Z,Math.floor(c.clientWidth),alle)}${k.fuss?`<p class="o">${k.fuss}</p>`:''}`:`<h3>${k.t}</h3><p class="msg">${k.leer}</p>`;
+  c.querySelectorAll('svg').forEach(s=>s.querySelector('.qm')?.setAttribute('tabindex','0'))})})}
+function neu(){alt=[1,1,1,1];zu();male()}
+function show(){if(!tip)bau();if(ref===D)return;const w=ref?null:ls.get('qt_sf');ref=D;A=prep(D?D.g:[]);alle=A.filter(x=>x.tore&&x.quoten);
+ const L=[...new Set(A.map(x=>x.l))].sort(),s=el('#qsl'),v=w?.[0]??s.value;s.innerHTML='<option value="">Alle</option>'+L.map(l=>`<option>${esc(l)}</option>`).join('');s.value=L.includes(v)?v:'';if(Array.isArray(w))FI.forEach((id,i)=>{if(i)el(id).value=w[i]??''});rechne()}
+function zu(){tip.hidden=true;document.querySelectorAll('.qm.an').forEach(m=>m.classList.remove('an'))}
+function auf(m){if(m.classList.contains('an'))return;zu();m.classList.add('an');const t=m.dataset.t.split('\n');
+ tip.innerHTML=`<b>${esc(t[0])}</b>`+t.slice(1).map(s=>`<span>${esc(s)}</span>`).join('');tip.style.left=tip.style.top='0';tip.hidden=false;
+ const b=m.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,W=document.documentElement.clientWidth;
+ tip.style.left=Math.max(8,Math.min(W-w-8,b.left+b.width/2-w/2))+scrollX+'px';tip.style.top=(b.top-h-6<8?b.bottom+6:b.top-h-6)+scrollY+'px'}
+// Getroffenes Element, im dichten Punktdiagramm das nächstgelegene
+function treffer(e){const s=e.target.closest?.('#qsa svg');if(!s)return null;if(!s.dataset.near)return e.target.closest('.qm');
+ const b=s.getBoundingClientRect();let n=null,d=24;for(const m of s.querySelectorAll('.qm')){const[x,y]=m.dataset.c.split(','),k=Math.hypot(e.clientX-b.left-x,e.clientY-b.top-y);if(k<d){d=k;n=m}}return n}
+function bau(){tip=document.createElement('div');tip.id='qtip';tip.setAttribute('aria-hidden','true');tip.hidden=true;document.body.append(tip);
+ const a=el('#qsa');a.innerHTML=SEC.map(([t,c,i],n)=>`<details class="box"${n?'':' open'}><summary><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg></span>${t}</summary><div class="qg">${c.map(s=>`<div class="${C[s[0]].wide?'breit':''}">${s.map(k=>`<article data-c="${k}"></article>`).join('')}</div>`).join('')}</div></details>`).join('');
+ a.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{zu();male()}));
+ el('[data-tab=statistik]').addEventListener('click',e=>{if(!e.target.closest('#qsr,#qsr2'))return;clearTimeout(timer);for(const id of FI)el(id).value='';rechne();el('#qsl').focus()});
+ for(const id of['#qsl','#qsv','#qsb'])el(id).addEventListener('change',rechne);
+ for(const id of['#qqv','#qqb'])el(id).addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(rechne,350)});
+ a.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){const m=treffer(e);m?auf(m):zu()}});
+ a.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')zu()});
+ document.addEventListener('click',e=>{const m=treffer(e);m?auf(m):zu()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')zu()});
+ // Ein Tab-Halt je Diagramm, innen Pfeiltasten
+ a.addEventListener('focusin',e=>{const m=e.target.closest('.qm');if(!m)return;m.closest('svg').querySelectorAll('.qm[tabindex="0"]').forEach(x=>x.setAttribute('tabindex','-1'));m.setAttribute('tabindex','0');if(m.matches(':focus-visible'))auf(m)});
+ a.addEventListener('focusout',zu);
+ a.addEventListener('keydown',e=>{const m=e.target.closest('.qm');if(!m)return;const s=m.closest('svg'),M=[...s.querySelectorAll('.qm')],i=M.indexOf(m),c=+s.dataset.cols,
+  j={ArrowRight:i+1,ArrowLeft:i-1,ArrowDown:i+c,ArrowUp:i-c,Home:0,End:M.length-1}[e.key];if(j===undefined)return;e.preventDefault();M[j]?.focus()});
+ new ResizeObserver(()=>{const w=a.clientWidth;if(!w||w===breite)return;if(breite)neu();breite=w}).observe(a);
+ document.fonts?.ready.then(neu)}
+return{show,prep,filt,agg,quart,quoten,ligen,monate,erg,heimAus,kopf,bin,C,GF,GX,dT,fg}})();
 </script>
 <script>
 const $=s=>document.querySelector(s),num=v=>typeof v==='number'&&isFinite(v);
@@ -655,12 +1074,12 @@ $('#sb').addEventListener('click',season);$('#sv').addEventListener('click',verg
 $('#pa').addEventListener('click',()=>paste('add'));$('#pr').addEventListener('click',guard('#pr','Wirklich alles ersetzen?',()=>paste('replace')));$('#bk').addEventListener('click',backup);$('#rs').addEventListener('click',reset);$('#rz').addEventListener('click',zuordnen);$('#ral').addEventListener('click',guard('#ral','Wirklich löschen?',()=>{ALX={};ls.set('qt_alias',ALX);$('#rv').innerHTML='<p class="o">Gelernte Namen gelöscht.</p>'}));
 $('#w').addEventListener('input',()=>{ls.set('qt_w',$('#w').value);render()});
 $('#lg').addEventListener('change',render);$('#q').addEventListener('input',quick);
-function showTab(t){document.querySelectorAll('main > section').forEach(s=>{s.hidden=s.dataset.tab!==t});document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$('#bar').hidden=!(t==='tipps'||t==='saison');ls.set('qt_tab',t);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t?'page':'false'));try{history.replaceState(null,'','#'+t)}catch(e){}}
+function showTab(t){document.querySelectorAll('main > section').forEach(s=>{s.hidden=s.dataset.tab!==t});document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$('#bar').hidden=!(t==='tipps'||t==='saison');if(t!=='statistik')ls.set('qt_tab',t);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t?'page':'false'));try{history.replaceState(null,'','#'+t)}catch(e){}if(t==='statistik')QS.show()}
 function setM(m){MET=m==='p'?'p':'q';ls.set('qt_m',MET);document.querySelectorAll('#mseg button').forEach(b=>{const on=b.dataset.m===MET;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});$('#q1w').hidden=MET==='p';$('#q3w').hidden=MET!=='p';render()}
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.t)));
 document.querySelectorAll('#mseg button').forEach(b=>b.addEventListener('click',()=>setM(b.dataset.m)));
 for(const id of['#a1','#ax','#a2'])$(id).addEventListener('input',quick);
 {const o=ls.get('qt_alias')||{};ALX={};for(const [k,v] of Object.entries(o))ALX[nkey(k)]=cluster(v)}const sw=ls.get('qt_w');if(sw)$('#w').value=sw;
 {const sd=ls.get('qt_d2');try{if(sd&&sd.g&&sd.g.length){const mg=!(sd.bv>=BASE_V);build(mg?withRoh(sd.g):sd.g,sd.ts);if(mg)save()}else build(fromBase(),BASE_TS)}catch(e){build(fromBase(),BASE_TS)}}
-fillLg();initS();setM(ls.get('qt_m')||'q');showTab(['tipps','saison','vergleich','daten'].includes(location.hash.slice(1))?location.hash.slice(1):(ls.get('qt_tab')||'tipps'));if(matchMedia('(min-width:900px)').matches)document.querySelectorAll('#dgrid details').forEach(d=>{d.open=true});
+fillLg();initS();setM(ls.get('qt_m')||'q');showTab(['tipps','saison','vergleich','statistik','daten'].includes(location.hash.slice(1))?location.hash.slice(1):(ls.get('qt_tab')||'tipps'));if(matchMedia('(min-width:900px)').matches)document.querySelectorAll('#dgrid details').forEach(d=>{d.open=true});
 </script><script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script></body></html>
